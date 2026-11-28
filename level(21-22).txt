@@ -1,0 +1,18 @@
+Bandit Level-21
+
+To connect to ssh run command:
+ssh -p 2220 bandit21@bandit.labs.overthewire.org
+
+Level(21-22) commands in sequence:
+Description of the problem -> A program is running automatically at regular intervals from cron, the time-based job scheduler. Look in /etc/cron.d/ for the configuration and see what command is being executed. 
+
+Commands in sequence:
+1. cd /etc/cron.d/
+
+2. cat cronjob_bandit22
+
+3. cat /usr/bin/cronjob_bandit22.sh
+
+4. cat /tmp/t7O6lds9S0RqQh9aMcz6ShpAoZKF7fgv
+
+Use the password to enter level 22.
