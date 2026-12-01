@@ -1,0 +1,12 @@
+Bandit Level-26
+
+To connect to ssh run command:
+ssh -p 2220 bandit26@bandit.labs.overthewire.org
+
+Level(26-27) commands in sequence:
+Description of the problem -> Good job getting a shell! Now hurry and grab the password for bandit27!
+
+Commands in sequence:
+1. ./bandit27-do cat /etc/bandit\_pass/bandit27
+
+Use the password to enter level 27.
