@@ -1,0 +1,14 @@
+Bandit Level-28
+
+To connect to ssh run command:
+git clone ssh://bandit28-git@bandit.labs.overthewire.org:2220/home/bandit28-git/repo
+
+Level(28-29) commands in sequence:
+Description of the problem -> There is a git repository at ssh://bandit28-git@bandit.labs.overthewire.org/home/bandit28-git/repo via the port 2220. The password for the user bandit28-git is the same as for the user bandit28.
+
+Commands in sequence:
+1. git log
+
+2. git show <Commit-id>
+
+Use the password to enter level 29.
