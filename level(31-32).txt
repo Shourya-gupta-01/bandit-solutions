@@ -1,0 +1,20 @@
+Bandit Level-31
+
+To connect to ssh run command:
+git clone ssh://bandit31-git@bandit.labs.overthewire.org:2220/home/bandit31-git/repo
+
+Level(31-32) commands in sequence:
+Description of the problem -> There is a git repository at ssh://bandit31-git@bandit.labs.overthewire.org/home/bandit31-git/repo via the port 2220. The password for the user bandit31-git is the same as for the user bandit31.
+
+Commands in sequence:
+1. cat README.md
+
+2. nvim 'key.txt'
+
+3. git add -f key.txt
+
+4. git commit -m 'Password btao'
+
+5. git push -u origin master
+
+Use the password to enter level 32.
